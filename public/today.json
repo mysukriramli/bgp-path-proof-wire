@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:42:17.958419+00:00",
+  "updated_at_utc": "2026-12-05T16:53:46.902282+00:00",
   "monitored_prefixes_count": 6,
   "prefixes": [
     {
@@ -16,7 +16,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "78c9ff10ffc02abdfc0cee277cd6be4351ab3d1722d4f0f204b3b269a619795b"
+      "proof_hash": "483496e40c374fd446ea21075efaca49fa14454121f768c3d44580f71d1ea503"
     },
     {
       "prefix": "1.1.1.0/24",
@@ -30,7 +30,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "38a365fcb01e444147ada73393856b2738d10bd42c8d9ce523efcc6d586e1c62"
+      "proof_hash": "ce840953a5680f356cc06f182910281e0d122a1e274ca5d26e0055a18e68b546"
     },
     {
       "prefix": "8.8.8.0/24",
@@ -45,7 +45,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "4d3fb03c3fdd2298157d8a0605a6cb61ab4ad536c35bfa7d220052a94310e26f"
+      "proof_hash": "81af0d8b09a39b3eb26c763b2b658608c7b6eba4beec64fdc9945be348a8c808"
     },
     {
       "prefix": "9.9.9.0/24",
@@ -60,7 +60,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "ec23df608c6e54562c63dd806f1fcb8f7bbdf2b8f2f84d0fcacf1a109c0ed4ff"
+      "proof_hash": "054444e4ba5cac0a04e3adfdb78b5e502d3e645ceb1b5cb7f3b7218946551cfd"
     },
     {
       "prefix": "199.232.0.0/16",
@@ -75,7 +75,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "04f481029ed96a41c75fbe17a0c17e23c681f4d41e7fec99253205a259951cd8"
+      "proof_hash": "ed4752d5d5b68dadcea01701114325de858664ec8948d1b6363ef75bedfa0b46"
     },
     {
       "prefix": "205.251.192.0/24",
@@ -90,7 +90,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "620bb2929fd9c6ace451bf78a462d633e86e5a09a2d51e1058a8d432b6493c46"
+      "proof_hash": "889dc1f89d45df6be958f38361f0a5042ed6c3d971b8eb1a9f553a5d029bf141"
     }
   ]
 }
