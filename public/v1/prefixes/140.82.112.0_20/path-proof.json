@@ -1,5 +1,5 @@
 {
-  "proof_hash": "23d17f3d5c6b120ec29e1971c86f14a10d68f75902e4a35d7b99e9dd5a9b7c60",
+  "proof_hash": "c02a99c080095d176c8a6ece655032be5bcb225f5cbf91e6f426b3e660043539",
   "prefix": "140.82.112.0/20",
   "origin_asn": 36459,
   "as_path": [
@@ -8,5 +8,5 @@
   ],
   "peer_visibility": 1.0,
   "rpki": "valid",
-  "verified_at_utc": "2026-12-12T23:48:31.126065+00:00"
+  "verified_at_utc": "2026-12-13T12:19:26.244932+00:00"
 }
