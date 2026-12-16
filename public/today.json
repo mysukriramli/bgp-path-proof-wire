@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T03:32:57.462169+00:00",
+  "updated_at_utc": "2026-12-16T15:10:08.839066+00:00",
   "monitored_prefixes_count": 6,
   "prefixes": [
     {
@@ -16,7 +16,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "32e8c2696a613a7d65bc9ce43895679ff554426ec7de5ef0746e18ec977fd161"
+      "proof_hash": "21d8d21791e3ecb5071b2f1537260b34fc31f8304f59fdc62cb580bb58bbd544"
     },
     {
       "prefix": "1.1.1.0/24",
@@ -30,7 +30,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "b8b9bd0cd68ee88baf2c88e0c083f4ea86a1ba19e4d07b5442e9e546132afbb1"
+      "proof_hash": "414d1a97a35333ce942b2d8cae7fadb71b92ac9364238c50328df3b0f2896506"
     },
     {
       "prefix": "8.8.8.0/24",
@@ -45,7 +45,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "33728a09b300fde3019289505079c57738367605f90057b067d5d5072f3cc99e"
+      "proof_hash": "2c406a15c0db6550ef8a9c362535983adc457d1c197510d066bcdd4720b020b3"
     },
     {
       "prefix": "9.9.9.0/24",
@@ -60,7 +60,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "572d3e12ce26016969127a68ce5d58344de96ae2b4c57e7fdb2065c4ef97ce45"
+      "proof_hash": "3b7b587255226bce18a0756e436d92b9ec67bd157ef19d251d6eb9d817e8cbcd"
     },
     {
       "prefix": "199.232.0.0/16",
@@ -75,21 +75,22 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "d92b5033c3771b75864a500c0211e4ffcd644a05558d61af231e4ee29b425ffc"
+      "proof_hash": "278cb29b1dd34230bd8ad33725d9017f6d3e1a57a31322f1842e70064b2443b0"
     },
     {
       "prefix": "205.251.192.0/24",
       "encoded_prefix": "205.251.192.0_24",
       "name": "AWS_Route53",
       "origin_asn": 16509,
-      "path_length": 1,
+      "path_length": 2,
       "as_path": [
+        8218,
         16509
       ],
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "4e9de284c7daaeb283c68d3a34816435244481734f1b591192202c340c19f862"
+      "proof_hash": "31c5d297975f9c2a9a5067b3c8d8df7ce533cf93ccc0ddc8260395f6c0e09aa9"
     }
   ]
 }
