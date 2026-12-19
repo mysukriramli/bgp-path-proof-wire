@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T19:36:38.575731+00:00",
+  "updated_at_utc": "2026-12-19T22:51:18.436628+00:00",
   "monitored_prefixes_count": 6,
   "prefixes": [
     {
@@ -16,7 +16,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "62d7dc89027add396a5a0e75b5fa7870faced8c5096a9b576417e947ca19a67c"
+      "proof_hash": "2aaf684e711ab8bba1285badafe193c591c9a5273033f591670086f5af179d4f"
     },
     {
       "prefix": "1.1.1.0/24",
@@ -30,7 +30,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "225741f41547b7fdf7197fd6009447ba83737da97a598a1bc9c1ac80adeeb4d3"
+      "proof_hash": "2b874d89e6a60183535a5f06ae8d95257e32922396165fcf6c5b86106ec8d0d6"
     },
     {
       "prefix": "8.8.8.0/24",
@@ -45,22 +45,21 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "1971678c8beae0f3aaa72906527d668913ecf42d9118be57dacd0d9b2f0dd813"
+      "proof_hash": "942d4cc392d7d8290a74fd282206d5e213b6252e014ca74ee86df86034aeebd8"
     },
     {
       "prefix": "9.9.9.0/24",
       "encoded_prefix": "9.9.9.0_24",
       "name": "Quad9_DNS",
       "origin_asn": 19281,
-      "path_length": 2,
+      "path_length": 1,
       "as_path": [
-        42,
         19281
       ],
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "f9489491babef57485b8da5a800f4167efc85efedc3d9f38367d52b22fd62c98"
+      "proof_hash": "1826e0dcdad2c6df8ba67198672acb3235376ceab817b26af1466f9374e40c90"
     },
     {
       "prefix": "199.232.0.0/16",
@@ -75,7 +74,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "e6cb94618f5bedf2b17e8f65fba8f661186ac7e163ab171a3208dba72c9c4841"
+      "proof_hash": "7ddfc894e259deb9eedee4aa35d81df269d8f8337dc9993129e42b87243476ce"
     },
     {
       "prefix": "205.251.192.0/24",
@@ -90,7 +89,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "2d13fd26e42ec96b093c9b04a4221abda241a49b19bc0a58e4c19a095124a27e"
+      "proof_hash": "9c99e9fdbfdf3c0b883284ba0609a41de204a24c6b481288bbaac1d6f1779a89"
     }
   ]
 }

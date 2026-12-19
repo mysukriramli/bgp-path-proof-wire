@@ -8,9 +8,9 @@
     36459
   ],
   "path_length": 2,
-  "collector_quorum": 328,
+  "collector_quorum": 329,
   "peer_visibility": 1.0,
   "rpki_status": "valid",
   "route_classification": "ORIGIN_STABLE",
-  "timestamp_utc": "2026-12-19T19:36:38.575731+00:00"
+  "timestamp_utc": "2026-12-19T22:51:18.436628+00:00"
 }
