@@ -1,5 +1,5 @@
 # BGP Path Proof Wire
-> Last Sync: 2026-12-21T17:41:01.884410+00:00 UTC
+> Last Sync: 2026-12-22T01:59:28.871891+00:00 UTC
 > Optimization: Deterministic AS-Path normalization, origin stability, and RPKI validity proofs.
 > Slashes hundreds of thousands of raw BGP JSON tokens to 100 to 700 tokens per route proof.
 
@@ -7,24 +7,24 @@
 - **GitHub_Infrastructure** (`140.82.112.0/20`) [ORIGIN_STABLE]:
   - Origin: `AS36459` | RPKI: `valid` | Visibility: `100.0%`
   - AS Path: `AS6461 -> AS36459`
-  - Proof Hash: `2285462854296bc2`
+  - Proof Hash: `e3b2f188f9872daf`
 - **Cloudflare_DNS** (`1.1.1.0/24`) [ORIGIN_STABLE]:
-  - Origin: `AS13335` | RPKI: `unknown` | Visibility: `100.0%`
+  - Origin: `AS13335` | RPKI: `valid` | Visibility: `100.0%`
   - AS Path: `AS13335`
-  - Proof Hash: `55435044bf7ce264`
+  - Proof Hash: `4fbf969e80de2af0`
 - **Google_DNS** (`8.8.8.0/24`) [ORIGIN_STABLE]:
   - Origin: `AS15169` | RPKI: `valid` | Visibility: `100.0%`
   - AS Path: `AS15692 -> AS15169`
-  - Proof Hash: `85814ba4860ac701`
+  - Proof Hash: `6bf6626e71b67fc4`
 - **Quad9_DNS** (`9.9.9.0/24`) [ORIGIN_STABLE]:
   - Origin: `AS19281` | RPKI: `valid` | Visibility: `100.0%`
   - AS Path: `AS42 -> AS19281`
-  - Proof Hash: `f2464b91a15f6a51`
+  - Proof Hash: `910a1d3d952684fd`
 - **Fastly_Edge_CDN** (`199.232.0.0/16`) [ORIGIN_STABLE]:
   - Origin: `AS54113` | RPKI: `valid` | Visibility: `100.0%`
   - AS Path: `AS8218 -> AS54113`
-  - Proof Hash: `6cce372320dc156e`
+  - Proof Hash: `5a6e0cef04e4eee8`
 - **AWS_Route53** (`205.251.192.0/24`) [ORIGIN_STABLE]:
   - Origin: `AS16509` | RPKI: `valid` | Visibility: `100.0%`
   - AS Path: `AS8218 -> AS16509`
-  - Proof Hash: `bf0f3f7202ec3d0e`
+  - Proof Hash: `5de2bcd16a8d06c4`
