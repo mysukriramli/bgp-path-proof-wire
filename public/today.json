@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T18:48:08.629322+00:00",
+  "date": "2026-12-24",
+  "updated_at_utc": "2026-12-24T00:00:17.438908+00:00",
   "monitored_prefixes_count": 6,
   "prefixes": [
     {
@@ -8,15 +8,14 @@
       "encoded_prefix": "140.82.112.0_20",
       "name": "GitHub_Infrastructure",
       "origin_asn": 36459,
-      "path_length": 2,
+      "path_length": 1,
       "as_path": [
-        6461,
         36459
       ],
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "8641343eb56166f840bd0091c6bb6de5416a1c53a381a349964c4158d7d5893d"
+      "proof_hash": "650f1ece1c0fff36aa7cb57091b8d49c3f692d4ff0afdc74f2bb9a63b7c1c046"
     },
     {
       "prefix": "1.1.1.0/24",
@@ -30,7 +29,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "84e3deda46af535a789b98494e04c2650b610c1ada2dd00dafdd494e28b1e370"
+      "proof_hash": "b4d54b777f6ea8ea74d52cc11dcefc37a1043788fee2bdde1f52514954ce5b7a"
     },
     {
       "prefix": "8.8.8.0/24",
@@ -45,7 +44,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "0c14d6bfcfad7c52ad5f0f587b27bf1b0710dc74f936c88a6dc788356eb521c5"
+      "proof_hash": "8c7ce856963e46be7f5d073f4fd4faa351f7a3a3d1ea2d81f099d54afc1afabb"
     },
     {
       "prefix": "9.9.9.0/24",
@@ -60,7 +59,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "4c3080926670f4d2bb0e4cb3a354e2b4eee0644ecabf6f92d184bb91dd4d7b68"
+      "proof_hash": "e92e55f92b222674fd85454ad0791aab86a7c4f5f3b370be2b6d573abc3ea32f"
     },
     {
       "prefix": "199.232.0.0/16",
@@ -75,7 +74,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "2cdbe2399193a43d2a0bdaaeeb53249d65b162488e9eaf20bf06955e856ff94b"
+      "proof_hash": "d463f069281806de42be0647254810c774439e9251185180520a0713e3d866f2"
     },
     {
       "prefix": "205.251.192.0/24",
@@ -90,7 +89,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "48219c8836807c76cc6487138cf0ae8857fd7fb74f6af456275638eba333b86e"
+      "proof_hash": "83671474a145257148e16a2da722ad03a20978cf1d173dd7081784ebb8719c21"
     }
   ]
 }
