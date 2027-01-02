@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "updated_at_utc": "2027-01-01T22:00:12.427822+00:00",
+  "date": "2027-01-02",
+  "updated_at_utc": "2027-01-02T05:21:10.767380+00:00",
   "monitored_prefixes_count": 6,
   "prefixes": [
     {
@@ -16,7 +16,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "9edb96d68d3a455dda3b2a5e032995a38dce3055b32d2e1251816298be5d5d20"
+      "proof_hash": "33fd1a55d9a8caddaba44011a4b2988292494026fd5284459c27dd069dca635e"
     },
     {
       "prefix": "1.1.1.0/24",
@@ -30,21 +30,22 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "ed6fa8adc2833c48e9bbcf5389d17919e4fadb5ca74c0d9f792096922ed1017d"
+      "proof_hash": "aed40341ac51862026a9d1978cb14ae663155d83ecd8a92e5123c92eaa0fe51f"
     },
     {
       "prefix": "8.8.8.0/24",
       "encoded_prefix": "8.8.8.0_24",
       "name": "Google_DNS",
       "origin_asn": 15169,
-      "path_length": 1,
+      "path_length": 2,
       "as_path": [
+        15692,
         15169
       ],
       "visibility": 1.0,
-      "rpki": "unknown",
+      "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "57712b55e3fd38a6bef9e9ab59d84c6de34865ce0cf88efb02937d69f82ff672"
+      "proof_hash": "0c13142ba7c28dee4d9713a6a0e7dba0c2e640b9d0a16bb02e0d0de2f6dbf19f"
     },
     {
       "prefix": "9.9.9.0/24",
@@ -59,7 +60,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "dd544528f1b89f473488a896ccd9e163a78b6a3ffca4f285c657448141e8dcff"
+      "proof_hash": "10d1789622a25db46e6fed9bbef1e4e8a57274e85553a1f26bc84c490b9a28e5"
     },
     {
       "prefix": "199.232.0.0/16",
@@ -74,7 +75,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "7f9fe2cdc928844760f61206a1e5b4f9a53b00cf9c12c7b626849f9d78ab9a8d"
+      "proof_hash": "7a7334dcbdb012ad01bb38899104d0501a16571c0e3982c665bbf8e2c007323a"
     },
     {
       "prefix": "205.251.192.0/24",
@@ -89,7 +90,7 @@
       "visibility": 1.0,
       "rpki": "valid",
       "classification": "ORIGIN_STABLE",
-      "proof_hash": "87b412815caa0e7828a5192164501755814c0c721b318bae68e3785cb84740bc"
+      "proof_hash": "e4f55a787029c183240283fb2564c759eddde6b1f6f85d240fd96b6cfebf7ef9"
     }
   ]
 }
